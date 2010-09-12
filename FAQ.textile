@@ -20,3 +20,7 @@ h3. How do you choose the "right" version of .so files for fat binaries.
 Unfortunately with fat binaries typically you can have three locations where the .so file ends up.  In ext/xxx/xxx.so (for source builds), and in lib/1.x/xxx.so for binary builds
 
 ffi for example handles this by requiring "all 3":http://bit.ly/c7m1gn and including ext as a "require path":http://bit.ly/bAX8s8
+
+h3. Some ruby versions don't cross compile
+
+Nope they don't.  Here's a list of some that "for sure do":http://blog.mmediasys.com/2009/12/16/rake-compiler-safe-list-of-ruby-versions-that-can-be-cross-compiled though other patch revisions might too.
