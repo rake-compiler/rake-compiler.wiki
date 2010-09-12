@@ -1,5 +1,10 @@
 The following is the list of suggested features by users that have higher priority than the ones found in the README file.
 
+* Allow build @cross-ruby@ with rake-compiler under Windows (VC6 platform)
+
+  rake-compiler @cross-ruby@ task is limited to using cross compiler, allowing to use MinGW on top of VC6 build of 
+  Ruby will open more the options for the project.
+
 * Allow targeting Ruby 1.8.6 using 1.8.7 version of Ruby (or vice-versa)
 
   There is a version lock in @rbconfig@ that limit usage of it in different interpreter version.
