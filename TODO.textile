@@ -1,5 +1,12 @@
 The following is the list of suggested features by users that have higher priority than the ones found in the README file.
 
+* Provide helper to access compiler host and location of tools in a agnostic way.
+
+  Packages like sqlite3-ruby or DataObjects requires access to GNU tools like @dlltool@.
+  Rake-compiler itself requires the host information to feed into @configure@ of Ruby or other libraries.
+
+  Basically, something like: @Rake::ExtensionTask::Compiler@
+
 * Allow build @cross-ruby@ with rake-compiler under Windows (VC6 platform)
 
   rake-compiler @cross-ruby@ task is limited to using cross compiler, allowing to use MinGW on top of VC6 build of 
