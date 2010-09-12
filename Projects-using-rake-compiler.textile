@@ -12,7 +12,7 @@ Thank you!
 * DataObjects (do_sqlite3, next branch, "native.rake":http://github.com/datamapper/do/blob/next/do_sqlite3/tasks/native.rake)
 * DataObjects (do_mysql, next branch, "native.rake":http://github.com/datamapper/do/blob/next/do_mysql/tasks/native.rake)
 * DataObjects (do_postgres, next branch, "native.rake":http://github.com/datamapper/do/blob/next/do_postgres/tasks/native.rake)
-* ruby-gazelle (integration with jeweler, "Rakefile":http://github.com/smtlaissezfaire/ruby_gazelle/blob/master/tasks/gem.rake)
+* ruby-gazelle (integration with jeweler, "c_extensions.rake":http://github.com/smtlaissezfaire/ruby_gazelle/blob/master/tasks/c_extensions.rake)
 * JSON (since 1.1.5, "Rakefile":http://json.rubyforge.org/svn/trunk/Rakefile)
 * hitimes( since 1.0.3, integration of cross-ruby with existing tasks, "extension.rake":http://github.com/copiousfreetime/hitimes/blob/master/tasks/extension.rake)
 * amalgalite (since 0.10.0, integration of cross-ruby with existing tasks, "extension.rake":http://github.com/copiousfreetime/amalgalite/tree/master/tasks/extension.rake)
