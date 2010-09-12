@@ -1,17 +1,5 @@
 The following is the list of suggested features by users that have higher priority than the ones found in the README file.
 
-* Bend the convention for extension folder.
-
-  Right now @ext_dir@ set the parent folder where rake-compiler looks for the extension folder (using the name).
-
-  <pre><code>
-  Rake::ExtensionTask.new("extension_one") do |ext|
-    ext.ext_dir = "ext/foo"       # will look for ext/foo/extension_one -- FAIL
-  end
-  </code></pre>
-
-  With the change, that will be fixed.
-
 * Provide helper to access compiler host and location of tools in a agnostic way.
 
   Packages like sqlite3-ruby or DataObjects requires access to GNU tools like @dlltool@.
