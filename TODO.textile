@@ -8,6 +8,10 @@ The following is the list of suggested features by users that have higher priori
 
   NOTE: Suggested will be expose it as @cross_gem_spec@ since @gem_spec@ is used for native versions.
 
+* Allow parameter passing to @extconf@
+
+  Right now the only way to feed parameters to @extconf@ is using @config_options@. This imposes some hardcoded paths. ideally @rake compile@ or @rake cross compile@ should be able to accept parameters after double dashes, like @gem install@ does.
+
 * Allow cross compilation to target multiple platforms (Suggested by Jonathan Stott)
 
   <pre><code>
