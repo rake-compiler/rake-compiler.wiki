@@ -1,1 +1,5 @@
 Welcome to the rake-compiler wiki!
+
+Here you can find information about other [[Projects using rake compiler]], read our [[FAQ]] section for common questions or check the [[Troubleshooting]] page for steps helping us find solutions.
+
+Enjoy!
