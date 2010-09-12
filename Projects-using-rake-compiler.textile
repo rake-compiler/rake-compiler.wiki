@@ -17,3 +17,4 @@ Thank you!
 * hitimes( since 1.0.3, integration of cross-ruby with existing tasks, "extension.rake":http://github.com/copiousfreetime/hitimes/blob/master/tasks/extension.rake)
 * amalgalite (since 0.10.0, integration of cross-ruby with existing tasks, "extension.rake":http://github.com/copiousfreetime/amalgalite/tree/master/tasks/extension.rake)
 * Thin (since 1.2.4, "Rakefile":http://github.com/macournoyer/thin/blob/master/Rakefile#L17-21)
+* Nokogiri ("Rakefile":http://github.com/tenderlove/nokogiri/blob/master/Rakefile)
