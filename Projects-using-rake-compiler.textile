@@ -6,8 +6,8 @@ It also serves to me (the rake-compiler developer) to try not break the user exp
 
 Thank you!
 
-* Johnson (http://github.com/jbarnette/johnson/blob/master/Rakefile)
-* ruby-ffi (http://kenai.com/projects/ruby-ffi/sources/mercurial/show)
-* Sqlite3-ruby (fork, http://github.com/luislavena/sqlite3-ruby/blob/master/tasks/native.rake)
-* DataObjects (do_sqlite3, next branch, http://github.com/datamapper/do/blob/next/do_sqlite3/Rakefile#L159-173)
-* DataObjects (do_mysql, next branch, http://github.com/datamapper/do/blob/next/do_mysql/Rakefile#L50-60)
+* Johnson ("Rakefile":http://github.com/jbarnette/johnson/blob/master/Rakefile)
+* ruby-ffi ("Mercurial repository":http://kenai.com/projects/ruby-ffi/sources/mercurial/show)
+* Sqlite3-ruby (fork, "native.rake":http://github.com/luislavena/sqlite3-ruby/blob/master/tasks/native.rake)
+* DataObjects (do_sqlite3, next branch, "Rakefile (lines 159-173)":http://github.com/datamapper/do/blob/next/do_sqlite3/Rakefile#L159-173)
+* DataObjects (do_mysql, next branch, "Rakefile (lines 50-60)":http://github.com/datamapper/do/blob/next/do_mysql/Rakefile#L50-60)
