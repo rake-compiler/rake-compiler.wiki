@@ -1,5 +1,13 @@
 The following is the list of suggested features by users that have higher priority than the ones found in the README file.
 
+* Expose Gem Specification for cross platform customization
+
+  Right now Gem::Specification being exposed is the original one. The @dup@ of it happens later in the process, when actually should happen if @cross_compile@ is defined.
+
+  This will allow adding specifics to the cross platform gem.
+
+  NOTE: Suggested will be expose it as @cross_gem_spec@ since @gem_spec@ is used for native versions.
+
 * Allow cross compilation to target multiple platforms (Suggested by Jonathan Stott)
 
   <pre><code>
