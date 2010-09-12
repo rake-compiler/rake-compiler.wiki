@@ -14,3 +14,9 @@ Here's an example
 </pre>
 
 another option would be x86-mingw32-60 if you want to target only msvcrt.dll v 6.0 (the standard).  By default mingw cross compile builds link against msvcrt.dll v 6.0.  You can mix and match though it's a bit dangerous (ask on the mailing list).
+
+h3. How do you choose the "right" version of fat binaries.
+
+Unfortunately with fat binaries typically you can have three locations where the .so file ends up.  In ext/xxx/xxx.so (for source builds), and in lib/1.x/xxx.so for binary builds
+
+ffi for example handles this by requiring "all 3":http://github.com/ffi/ffi/blob/980ec93b6cfb49d4ce57dec55de8ea773ae9436d/lib/ffi.rb and including ext as a "require path":http://github.com/ffi/ffi/blob/980ec93b6cfb49d4ce57dec55de8ea773ae9436d/ffi.gemspec
