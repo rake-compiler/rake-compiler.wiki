@@ -16,3 +16,4 @@ Thank you!
 * JSON (since 1.1.5, "Rakefile":http://json.rubyforge.org/svn/trunk/Rakefile)
 * hitimes( since 1.0.3, integration of cross-ruby with existing tasks, "extension.rake":http://github.com/copiousfreetime/hitimes/blob/master/tasks/extension.rake)
 * amalgalite (since 0.10.0, integration of cross-ruby with existing tasks, "extension.rake":http://github.com/copiousfreetime/amalgalite/tree/master/tasks/extension.rake)
+* Thin (since 1.2.4, "Rakefile":http://github.com/macournoyer/thin/blob/master/Rakefile#L17-21)
