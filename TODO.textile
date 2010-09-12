@@ -1,13 +1,5 @@
 The following is the list of suggested features by users that have higher priority than the ones found in the README file.
 
-* Expose Gem Specification for cross platform customization
+NOTE: All the items here got moved as GitHub Issues:
 
-  Right now Gem::Specification being exposed is the original one. The @dup@ of it happens later in the process, when actually should happen if @cross_compile@ is defined.
-
-  This will allow adding specifics to the cross platform gem.
-
-  NOTE: Suggested will be expose it as @cross_gem_spec@ since @gem_spec@ is used for native versions.
-
-* Allow parameter passing to @extconf@
-
-  Right now the only way to feed parameters to @extconf@ is using @config_options@. This imposes some hardcoded paths. ideally @rake compile@ or @rake cross compile@ should be able to accept parameters after double dashes, like @gem install@ does.
+http://github.com/luislavena/rake-compiler/issues
