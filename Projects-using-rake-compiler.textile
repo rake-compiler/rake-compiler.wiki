@@ -20,3 +20,4 @@ Thank you!
 * Nokogiri ("Rakefile":http://github.com/tenderlove/nokogiri/blob/master/Rakefile)
 * ruby-pg ("Rakefile":http://bitbucket.org/ged/ruby-pg/src/tip/Rakefile.local)
 * pkcs11 ("Rakefile":http://github.com/larskanis/pkcs11/blob/master/Rakefile)
+* melbourne ("Rakefile":http://github.com/simplabs/melbourne/blob/master/Rakefile)
