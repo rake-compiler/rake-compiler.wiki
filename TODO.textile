@@ -7,10 +7,12 @@ The following is the list of suggested features by users that have higher priori
 
   Basically, something like: @Rake::ExtensionTask::Compiler@
 
-* Allow build @cross-ruby@ with rake-compiler under Windows (VC6 platform)
+* -Allow build @cross-ruby@ with rake-compiler under Windows (VC6 platform)-
 
   rake-compiler @cross-ruby@ task is limited to using cross compiler, allowing to use MinGW on top of VC6 build of 
   Ruby will open more the options for the project.
+
+  *Gone*: This will be kind of replaced with @devkit@ gem
 
 * Allow targeting Ruby 1.8.6 using 1.8.7 version of Ruby (or vice-versa)
 
