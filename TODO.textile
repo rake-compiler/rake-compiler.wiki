@@ -1,0 +1,9 @@
+The following is the list of suggested features by users that have higher priority than the ones found in the README file.
+
+* Allow targeting Ruby 1.8.6 using 1.8.7 version of Ruby (or vice-versa)
+
+  There is a version lock in @rbconfig@ that limit usage of it in different interpreter version.
+
+* Track complete versions, including build and patchlevel
+
+  Right now only @major.minor@ is being used, so version with different patchlevel cannot be targeted using @RUBY_CC_VERSION@
