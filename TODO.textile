@@ -12,3 +12,12 @@ The following is the list of suggested features by users that have higher priori
 * Track complete versions, including build and patchlevel
 
   Right now only @major.minor@ is being used, so version with different patchlevel cannot be targeted using @RUBY_CC_VERSION@
+
+* Allow cross compilation to target multiple platforms (Suggested by Jonathan Stott)
+
+  <pre><code>
+  Rake::ExtensionTask.new("extension_one", gem_spec) do |ext|
+    ext.cross_compile = true
+    ext.cross_platforms = ['i386-mswin32', 'i386-mingw32']
+  end
+  </code></pre>
