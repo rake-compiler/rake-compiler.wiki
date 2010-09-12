@@ -23,4 +23,8 @@ ffi for example handles this by requiring "all 3":http://bit.ly/c7m1gn and inclu
 
 h3. Some ruby versions don't cross compile
 
-Nope they don't.  Here's a list of some that "for sure do":http://blog.mmediasys.com/2009/12/16/rake-compiler-safe-list-of-ruby-versions-that-can-be-cross-compiled though other patch revisions might too.
+Nope they don't.  Here's a list of some that "for sure do":http://blog.mmediasys.com/2009/12/16/rake-compiler-safe-list-of-ruby-versions-that-can-be-cross-compiled though other patch revisions might too.  In general try compiling (the compile phase) with the first ruby in your path being the same version as that you are trying to cross compile.
+
+h3. How to specify 'RUBY_CC_VERSION1.8.6:1.9.1'  programmatically
+
+drop <pre>ENV['RUBY_CC_VERSION'] = '1.8.6:1.9.1'</pre> into your Rakefile before your require the extensiontask.
