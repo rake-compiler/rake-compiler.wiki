@@ -12,3 +12,4 @@ Thank you!
 * DataObjects (do_sqlite3, next branch, "Rakefile (lines 159-173)":http://github.com/datamapper/do/blob/next/do_sqlite3/Rakefile#L159-173)
 * DataObjects (do_mysql, next branch, "Rakefile (lines 50-60)":http://github.com/datamapper/do/blob/next/do_mysql/Rakefile#L50-60)
 * ruby-gazelle (integration with jeweler, "Rakefile":http://github.com/smtlaissezfaire/ruby_gazelle/blob/master/tasks/gem.rake)
+* JSON (since 1.1.5, "Rakefile":http://json.rubyforge.org/svn/trunk/Rakefile)
