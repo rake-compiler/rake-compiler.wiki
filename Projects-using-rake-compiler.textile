@@ -27,3 +27,4 @@ Thank you!
 * iobuffer ("Rakefile":https://github.com/tarcieri/iobuffer/blob/master/Rakefile#L53-56)
 * cool.io ("Rakefile":https://github.com/tarcieri/cool.io/blob/master/Rakefile#L51-57)
 * therubyracer ("Rakefile":https://github.com/cowboyd/therubyracer/blob/master/Rakefile#L27)
+* bcrypt-ruby ("Rakefile":https://github.com/codahale/bcrypt-ruby/blob/master/Rakefile)
