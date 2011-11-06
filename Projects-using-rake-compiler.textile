@@ -29,3 +29,5 @@ Thank you!
 * therubyracer ("Rakefile":https://github.com/cowboyd/therubyracer/blob/master/Rakefile#L27)
 * bcrypt-ruby ("Rakefile":https://github.com/codahale/bcrypt-ruby/blob/master/Rakefile)
 * ruby-stemmer ("Rakefile":https://github.com/aurelian/ruby-stemmer/blob/master/Rakefile)
+* id3lib-ruby ("Rakefile":https://github.com/robinst/id3lib-ruby/blob/master/Rakefile)
+* taglib-ruby ("Rakefile":https://github.com/robinst/taglib-ruby/blob/master/Rakefile)
