@@ -13,7 +13,9 @@ Here's an example
   end
 </pre>
 
-another option would be x86-mingw32-60 if you want to target only msvcrt.dll v 6.0 (the standard).  By default mingw cross compile builds link against msvcrt.dll v 6.0.  You can mix and match though it's a bit dangerous (ask on the mailing list).
+Either you can use @i386@ or @x86@ to identify architecture. RubyGems will automatically convert it to the later.
+
+Another option would be x86-mswin32-60 if you want to target only msvcrt.dll v 6.0 (the standard).  By default mingw cross compile builds link against msvcrt.dll v 6.0.  You can mix and match though it's a bit dangerous (ask on the mailing list).
 
 h3. How do you choose the "right" version of .so files for fat binaries.
 
