@@ -32,3 +32,4 @@ Thank you!
 * id3lib-ruby ("Rakefile":https://github.com/robinst/id3lib-ruby/blob/master/Rakefile)
 * taglib-ruby ("Rakefile":https://github.com/robinst/taglib-ruby/blob/master/Rakefile)
 * rubydeps ("Rakefile":https://github.com/dcadenas/rubydeps/blob/master/Rakefile)
+* rugged ("Rakefile":https://github.com/libgit2/rugged/blob/development/Rakefile)
