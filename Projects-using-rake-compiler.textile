@@ -33,3 +33,4 @@ Thank you!
 * taglib-ruby ("Rakefile":https://github.com/robinst/taglib-ruby/blob/master/Rakefile)
 * rubydeps ("Rakefile":https://github.com/dcadenas/rubydeps/blob/master/Rakefile)
 * rugged ("Rakefile":https://github.com/libgit2/rugged/blob/development/Rakefile)
+* Eventmachine ("package.rake":https://github.com/eventmachine/eventmachine/blob/master/rakelib/package.rake)
