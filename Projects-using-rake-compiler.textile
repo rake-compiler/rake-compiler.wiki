@@ -35,3 +35,5 @@ Thank you!
 * rugged ("Rakefile":https://github.com/libgit2/rugged/blob/development/Rakefile)
 * Eventmachine ("package.rake":https://github.com/eventmachine/eventmachine/blob/master/rakelib/package.rake)
 * Faye-websocket ("blog post":http://blog.jcoglan.com/2012/07/29/your-first-ruby-native-extension-c/ by James Coglan)
+* libcdb-ruby ("Rakefile":https://github.com/blackwinter/libcdb-ruby/blob/master/Rakefile, via "hen":https://github.com/blackwinter/hen/blob/v0.4.6/lib/hens/gem.rake#L268-295)
+* ruby-filemagic ("Rakefile":https://github.com/blackwinter/ruby-filemagic/blob/master/Rakefile, via "hen":https://github.com/blackwinter/hen/blob/v0.4.6/lib/hens/gem.rake#L268-295)
