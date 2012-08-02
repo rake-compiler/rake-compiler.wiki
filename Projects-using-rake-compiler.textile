@@ -34,3 +34,4 @@ Thank you!
 * rubydeps ("Rakefile":https://github.com/dcadenas/rubydeps/blob/master/Rakefile)
 * rugged ("Rakefile":https://github.com/libgit2/rugged/blob/development/Rakefile)
 * Eventmachine ("package.rake":https://github.com/eventmachine/eventmachine/blob/master/rakelib/package.rake)
+* Faye-websocket ("blog post":http://blog.jcoglan.com/2012/07/29/your-first-ruby-native-extension-c/ by James Coglan)
