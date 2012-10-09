@@ -7,7 +7,7 @@ It also serves to me (the rake-compiler developer) to try not break the user exp
 Thank you!
 
 * TinyTds ("Rakefile":http://github.com/rails-sqlserver/tiny_tds/blob/master/Rakefile)
-* Gherkin ("compile.rake":http://github.com/aslakhellesoy/gherkin/blob/master/tasks/compile.rake and "gems.rake":http://github.com/aslakhellesoy/gherkin/blob/master/tasks/gems.rake)
+* Gherkin ("compile.rake":http://github.com/cucumber/gherkin/blob/master/tasks/compile.rake and "gems.rake":http://github.com/cucumber/gherkin/blob/master/tasks/gems.rake)
 * Johnson ("Rakefile":http://github.com/jbarnette/johnson/blob/master/Rakefile)
 * ruby-ffi ("Rakefile":http://github.com/ffi/ffi/blob/master/Rakefile)
 * Sqlite3-ruby (fork, "native.rake":http://github.com/luislavena/sqlite3-ruby/blob/master/tasks/native.rake)
