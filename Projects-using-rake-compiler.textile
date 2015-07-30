@@ -39,3 +39,4 @@ Thank you!
 * ruby-filemagic ("Rakefile":https://github.com/blackwinter/ruby-filemagic/blob/master/Rakefile, via "hen":https://github.com/blackwinter/hen/blob/v0.4.6/lib/hens/gem.rake#L268-295)
 * ruby-bitfield ("Rakefile":http://github.com/halfdan/ruby-bitfield/blob/master/Rakefile)
 * concurrent-ruby ("Rakefile":https://github.com/ruby-concurrency/concurrent-ruby/blob/master/Rakefile#L47-75)
+* mysql2 ("tasks/compile.rake":https://github.com/brianmario/mysql2/blob/master/tasks/compile.rake)
