@@ -40,3 +40,6 @@ Thank you!
 * ruby-bitfield ("Rakefile":http://github.com/halfdan/ruby-bitfield/blob/master/Rakefile)
 * concurrent-ruby ("Rakefile":https://github.com/ruby-concurrency/concurrent-ruby/blob/master/Rakefile#L47-75)
 * mysql2 ("tasks/compile.rake":https://github.com/brianmario/mysql2/blob/master/tasks/compile.rake)
+* ruby-processing ("Rakefile":https://github.com/jashkenas/ruby-processing/blob/master/JRakefile)
+* pbox2d ("Rakefile":https://github.com/ruby-processing/jbox2d/blob/master/Rakefile)
+* toxicgem ("Rakefile":https://github.com/ruby-processing/toxicgem/blob/master/Rakefile)
