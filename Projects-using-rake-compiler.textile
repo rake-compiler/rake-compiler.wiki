@@ -20,7 +20,7 @@ Thank you!
 * amalgalite (since 0.10.0,  "extension.rake":http://github.com/copiousfreetime/amalgalite/tree/master/tasks/extension.rake)
 * Thin (since 1.2.4, "Rakefile":http://github.com/macournoyer/thin/blob/master/Rakefile#L17-21)
 * Nokogiri ("Rakefile":http://github.com/sparklemotion/nokogiri/blob/master/Rakefile)
-* ruby-pg ("Rakefile":http://bitbucket.org/ged/ruby-pg/src/tip/Rakefile.local)
+* ruby-pg ("Rakefile":https://github.com/ged/ruby-pg/blob/master/Rakefile)
 * pkcs11 ("Rakefile":http://github.com/larskanis/pkcs11/blob/master/Rakefile)
 * melbourne ("Rakefile":http://github.com/simplabs/melbourne/blob/master/Rakefile)
 * rankable_graph ("Rakefile":http://github.com/cubox/rankable_graph/blob/master/Rakefile)
