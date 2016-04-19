@@ -40,3 +40,4 @@ Thank you!
 * ruby-bitfield ("Rakefile":http://github.com/halfdan/ruby-bitfield/blob/master/Rakefile)
 * concurrent-ruby ("Rakefile":https://github.com/ruby-concurrency/concurrent-ruby/blob/master/Rakefile#L47-75)
 * mysql2 ("tasks/compile.rake":https://github.com/brianmario/mysql2/blob/master/tasks/compile.rake)
+* rmmseg-cpp-new ("Rakefile":https://github.com/Eric-Guo/rmmseg-cpp-new/blob/master/Rakefile)
